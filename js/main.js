@@ -2,7 +2,7 @@
       <a class="card" href="${S(n.href||"#")}"${s(n.href)} style="--n:${f%3};--rot:${t[f%6]}deg;--dy:${e[f%6]}px;--tape:${o[f%6]}deg;--accent-c:${S(n.accent||"#ffcf3f")}">
         <span class="card__inner">
           <span class="card__tape"></span>
-          <span class="card__cover">${n.image?`<img src="${S(n.image)}" alt="" loading="lazy">`:se(n.cover,n.accent||"#ffcf3f")}</span>
+          <span class="card__cover${n.cover==="aman-mcp"?" card__cover--aman-mcp":""}">${n.cover==="aman-mcp"?`<span class="mcp-art" aria-hidden="true"><span class="mcp-art__top"><span class="mcp-art__icon"><img src="assets/aman-mcp-icon.svg" alt="" loading="lazy"></span><span class="mcp-art__label">DEVELOPER TOOLS</span></span><span class="mcp-art__name">Aman MCP<span>.</span></span><span class="mcp-art__tagline">One bridge.<br>Multiple AI assistants.</span><span class="mcp-art__bottom"><span>LOCAL-FIRST</span><span>WINDOWS · MCP</span></span></span>`:n.image?`<img src="${S(n.image)}" alt="" loading="lazy">`:se(n.cover,n.accent||"#ffcf3f")}</span>
           <span class="card__foot">
             <span>
               <span class="card__kind">${S(n.kind)}${n.note?`, ${S(n.note)}`:""}</span>
